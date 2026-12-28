@@ -66,21 +66,21 @@ Practice flags:
 ```
 
 ## Examples
-1. Encode text to WAV
+### Encode text to WAV
 ```bash
 cwtrainer encode -text "CQ CQ DE VU39FW K" -wpm 20 -tone 700 -out cq.wav
 ```
 
 > note: only `-text` and `-out` flags are required, rest are optional with those values as default
 
-2. Decode a WAV file (auto-detect WPM)
+### Decode a WAV file (auto-detect WPM)
 ```bash
 cwtrainer decode -in cq.wav
 ```
 
 > note: `-in` is required
 
-3. Practice copying
+### Practice copying
 
 ```bash
 # random callsigns
