@@ -17,7 +17,7 @@ func goertzelMag(block []float64, sampleRate int, targetHz float64) float64 {
 		return 0
 	}
 
-	omega := 2.0*math.Pi + targetHz/float64(sampleRate)
+	omega := 2.0 * math.Pi * targetHz / float64(sampleRate)
 	coeff := 2.0 * math.Cos(omega)
 
 	var s1, s2 float64
