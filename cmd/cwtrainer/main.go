@@ -1,4 +1,4 @@
-package cwtrainer
+package main
 
 import "fmt"
 
